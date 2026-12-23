@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Career Results</title>
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Career Suggestions</h1>
+
+    <h3>Hello, {{ name }}!</h3>
+
+    <p>Based on your selected skills, these careers may suit you:</p>
+
+    {% if results %}
+
+        {% for career, score in results %}
+
+            <div class="result">
+                <h3>{{ career }}</h3>
+                <p>Matching skills: {{ score }}</p>
+            </div>
+
+        {% endfor %}
+
+    {% else %}
+
+        <p>No matching careers found. Try selecting more skills.</p>
+
+    {% endif %}
+
+    <a href="/">Go Back</a>
+
+</div>
+
+</body>
+</html>

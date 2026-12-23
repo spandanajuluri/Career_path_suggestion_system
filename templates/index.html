@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Career Path Suggestion System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <h1>Career Path Suggestion System</h1>
+
+    <p>Find a career based on your skills and interests!</p>
+
+    <form action="/suggest" method="POST">
+
+        <label>Enter Your Name:</label>
+        <input type="text" name="name" required>
+
+        <h3>Select Your Skills:</h3>
+
+        <input type="checkbox" name="skills" value="Python"> Python<br>
+        <input type="checkbox" name="skills" value="SQL"> SQL<br>
+        <input type="checkbox" name="skills" value="Excel"> Excel<br>
+        <input type="checkbox" name="skills" value="Java"> Java<br>
+        <input type="checkbox" name="skills" value="HTML"> HTML<br>
+        <input type="checkbox" name="skills" value="CSS"> CSS<br>
+
+        <h3>Select Your Interest:</h3>
+
+        <select name="interest">
+            <option value="Data">Data Analytics</option>
+            <option value="Development">Software Development</option>
+            <option value="AI">Artificial Intelligence</option>
+            <option value="Web">Web Development</option>
+        </select>
+
+        <br><br>
+
+        <button type="submit">Suggest Career</button>
+
+    </form>
+
+</body>
+</html>
